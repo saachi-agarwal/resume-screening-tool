@@ -3,6 +3,8 @@
 A Streamlit app that scores and ranks resumes against a job description,
 combining a rule-based ATS score with optional AI-generated qualitative review.
 
+##LIVE APP
+TRY IT HERE: https://resume-screening-tool-ilvckxtopgwgse6mb7rrge.streamlit.app/
 ## Project structure
 
 ```
