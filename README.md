@@ -16,7 +16,10 @@ resume_screening_tool/
 │   ├── ats_scorer.py          # Relevance + keyword + experience scoring
 │   └── ai_ranker.py           # LLM-based qualitative candidate review
 ```
+## DEMO- INPUT & OUTPUT
 <img width="1366" height="768" alt="Screenshot (791)" src="https://github.com/user-attachments/assets/866e38dc-fe9d-4dea-8b1d-fd1e14ec56f3" />
+<img width="1366" height="768" alt="Screenshot (792)" src="https://github.com/user-attachments/assets/cce58e0e-3144-4c0a-b48a-35d092e51cf1" />
+<img width="1366" height="768" alt="Screenshot (793)" src="https://github.com/user-attachments/assets/fe60966b-5b90-4f81-869f-68808aa61a4d" />
 
 ## Setup (Windows, same layout as your existing project)
 
